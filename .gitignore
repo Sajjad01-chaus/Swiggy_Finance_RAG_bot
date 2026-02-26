@@ -1,0 +1,27 @@
+
+# Virtual Environment
+myvenv/
+venv/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Model / Cache
+.cache/
+
+# Vector Store
+retriever.pkl
+
+# Data Files
+data/
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

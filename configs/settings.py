@@ -1,0 +1,17 @@
+# Embedding & Retrieval
+EMBEDDING_MODEL = "BAAI/bge-large-en-v1.5"
+RERANKER_MODEL = "BAAI/bge-reranker-large"
+
+RETRIEVAL_TOP_K = 20
+RERANK_TOP_K = 10
+
+DENSE_WEIGHT = 0.6
+BM25_WEIGHT = 0.4
+
+# Validation
+GROUNDING_THRESHOLD = 0.60
+
+# LLM
+LLM_MODEL = "llama-3.3-70b-versatile"
+LLM_TEMPERATURE = 0.0
+LLM_MAX_TOKENS = 800
